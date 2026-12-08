@@ -1,0 +1,6 @@
+Python 3.11.9 (main, Apr  2 2024, 10:12:12) [GCC 11.4.0] on linux
+Type "help", "copyright", "credits" or "license" for more information.
+>>> from emotion_detection import emotion_detector
+>>> print(emotion_detector("I love this new technology"))
+{"emotionPredictions":[{"emotion":{"anger":0.005,"disgust":0.002,"fear":0.003,"joy":0.958,"sadness":0.032},"target":""}],"producerId":{"name":"Voting based Ensemble","version":"0.0.1"}}
+>>> exit()
